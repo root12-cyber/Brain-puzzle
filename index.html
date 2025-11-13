@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Brain Puzzles — Simple Tracker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Brain Puzzles</h1>
+    <nav>
+      <button data-route="dashboard" class="route active">Dashboard</button>
+      <button data-route="reaction" class="route">Reaction Timer</button>
+      <button data-route="memory" class="route">Memory Grid</button>
+      <button data-route="numbers" class="route">Number Recall</button>
+    </nav>
+  </header>
+
+  <main id="app">
+    <!-- App renders here -->
+  </main>
+
+  <footer>
+    <small>Built with vanilla JavaScript • Stores scores in localStorage</small>
+  </footer>
+
+  <div id="debug" aria-live="polite" style="position:fixed;right:12px;bottom:12px;max-width:320px;max-height:220px;overflow:auto;background:rgba(0,0,0,0.75);color:#fff;padding:8px;border-radius:8px;font-size:12px;z-index:9999">Debug messages will appear here</div>
+  <script src="app.js" defer></script>
+</body>
+</html>
